@@ -149,6 +149,7 @@ Happy Coding! 🚀
 | [0389-find-the-difference](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -180,6 +181,7 @@ Happy Coding! 🚀
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -241,6 +243,7 @@ Happy Coding! 🚀
 | [0283-move-zeroes](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
