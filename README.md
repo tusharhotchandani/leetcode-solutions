@@ -159,6 +159,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Array
 |  |
 | ------- |
@@ -182,6 +183,7 @@ Happy Coding! 🚀
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -293,4 +295,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
