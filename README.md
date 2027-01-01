@@ -205,6 +205,7 @@ Happy Coding! 🚀
 | [0035-search-insert-position](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -299,4 +300,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
