@@ -148,6 +148,7 @@ Happy Coding! 🚀
 | [0344-reverse-string](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2264-largest-3-same-digit-number-in-string) |
@@ -217,6 +218,7 @@ Happy Coding! 🚀
 | [0268-missing-number](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/tusharhotchandani/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
